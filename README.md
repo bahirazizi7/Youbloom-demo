@@ -34,3 +34,25 @@ The app fetches data from a public REST API ([JSONPlaceholder](https://jsonplace
 - **Testing:** Jest and React Testing Library
 
 ## File Structure
+src/
+│
+├── app/
+│   └── store.js           # Redux store setup
+│
+├── features/
+│   └── auth/
+│       └── authSlice.js   # Authentication slice (Redux)
+│
+├── components/
+│   └── Navbar.jsx          # Navigation bar component
+│
+├── pages/
+│   ├── Login.jsx           # Login page
+│   ├── Main.jsx            # Main page (users list + search)
+│   └── Detail.jsx          # User detail page
+│
+├── services/
+│   └── api.js             # Axios API calls
+│
+├── App.jsx                # Root App component
+└── main.jsx               # Entry point (ReactDOM render)
